@@ -76,6 +76,7 @@ this repo contains all the leetcode questions that I solve. It's a repo to re ch
 | [1851-minimum-interval-to-include-each-query](https://github.com/sourav-357/leetcode/tree/master/1851-minimum-interval-to-include-each-query) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/sourav-357/leetcode/tree/master/2251-number-of-flowers-in-full-bloom) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/sourav-357/leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [4053-minimum-operations-to-make-every-element-palindromic](https://github.com/sourav-357/leetcode/tree/master/4053-minimum-operations-to-make-every-element-palindromic) |
 ## Binary Tree
 |  |
 | ------- |
@@ -187,6 +188,7 @@ this repo contains all the leetcode questions that I solve. It's a repo to re ch
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/sourav-357/leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3903-smallest-stable-index-i](https://github.com/sourav-357/leetcode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/sourav-357/leetcode/tree/master/3904-smallest-stable-index-ii) |
+| [4053-minimum-operations-to-make-every-element-palindromic](https://github.com/sourav-357/leetcode/tree/master/4053-minimum-operations-to-make-every-element-palindromic) |
 | [4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i](https://github.com/sourav-357/leetcode/tree/master/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i) |
 ## Stack
 |  |
