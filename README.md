@@ -345,6 +345,7 @@ this repo contains all the leetcode questions that I solve. It's a repo to re ch
 | ------- |
 | [0036-valid-sudoku](https://github.com/sourav-357/leetcode/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/sourav-357/leetcode/tree/master/0037-sudoku-solver) |
+| [0076-minimum-window-substring](https://github.com/sourav-357/leetcode/tree/master/0076-minimum-window-substring) |
 | [0127-word-ladder](https://github.com/sourav-357/leetcode/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/sourav-357/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/sourav-357/leetcode/tree/master/0133-clone-graph) |
@@ -458,6 +459,7 @@ this repo contains all the leetcode questions that I solve. It's a repo to re ch
 | [0032-longest-valid-parentheses](https://github.com/sourav-357/leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0071-simplify-path](https://github.com/sourav-357/leetcode/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/sourav-357/leetcode/tree/master/0072-edit-distance) |
+| [0076-minimum-window-substring](https://github.com/sourav-357/leetcode/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/sourav-357/leetcode/tree/master/0079-word-search) |
 | [0127-word-ladder](https://github.com/sourav-357/leetcode/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/sourav-357/leetcode/tree/master/0139-word-break) |
@@ -680,6 +682,7 @@ this repo contains all the leetcode questions that I solve. It's a repo to re ch
 ## Sliding Window
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/sourav-357/leetcode/tree/master/0076-minimum-window-substring) |
 | [0239-sliding-window-maximum](https://github.com/sourav-357/leetcode/tree/master/0239-sliding-window-maximum) |
 | [0567-permutation-in-string](https://github.com/sourav-357/leetcode/tree/master/0567-permutation-in-string) |
 | [1052-grumpy-bookstore-owner](https://github.com/sourav-357/leetcode/tree/master/1052-grumpy-bookstore-owner) |
