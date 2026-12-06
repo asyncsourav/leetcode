@@ -253,6 +253,7 @@ this repo contains all the leetcode questions that I solve. It's a repo to re ch
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/sourav-357/leetcode/tree/master/0007-reverse-integer) |
+| [0070-climbing-stairs](https://github.com/sourav-357/leetcode/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/sourav-357/leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0282-expression-add-operators](https://github.com/sourav-357/leetcode/tree/master/0282-expression-add-operators) |
 | [0367-valid-perfect-square](https://github.com/sourav-357/leetcode/tree/master/0367-valid-perfect-square) |
@@ -316,6 +317,7 @@ this repo contains all the leetcode questions that I solve. It's a repo to re ch
 | [0045-jump-game-ii](https://github.com/sourav-357/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/sourav-357/leetcode/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/sourav-357/leetcode/tree/master/0064-minimum-path-sum) |
+| [0070-climbing-stairs](https://github.com/sourav-357/leetcode/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/sourav-357/leetcode/tree/master/0072-edit-distance) |
 | [0095-unique-binary-search-trees-ii](https://github.com/sourav-357/leetcode/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/sourav-357/leetcode/tree/master/0096-unique-binary-search-trees) |
@@ -583,6 +585,7 @@ this repo contains all the leetcode questions that I solve. It's a repo to re ch
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/sourav-357/leetcode/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/sourav-357/leetcode/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/sourav-357/leetcode/tree/master/0140-word-break-ii) |
 | [0509-fibonacci-number](https://github.com/sourav-357/leetcode/tree/master/0509-fibonacci-number) |
