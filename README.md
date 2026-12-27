@@ -106,6 +106,7 @@ this repo contains all the leetcode questions that I solve. It's a repo to re ch
 | [0047-permutations-ii](https://github.com/sourav-357/leetcode/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/sourav-357/leetcode/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/sourav-357/leetcode/tree/master/0055-jump-game) |
+| [0063-unique-paths-ii](https://github.com/sourav-357/leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/sourav-357/leetcode/tree/master/0064-minimum-path-sum) |
 | [0078-subsets](https://github.com/sourav-357/leetcode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/sourav-357/leetcode/tree/master/0079-word-search) |
@@ -319,6 +320,7 @@ this repo contains all the leetcode questions that I solve. It's a repo to re ch
 | [0045-jump-game-ii](https://github.com/sourav-357/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/sourav-357/leetcode/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/sourav-357/leetcode/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/sourav-357/leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/sourav-357/leetcode/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/sourav-357/leetcode/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/sourav-357/leetcode/tree/master/0072-edit-distance) |
@@ -561,6 +563,7 @@ this repo contains all the leetcode questions that I solve. It's a repo to re ch
 | ------- |
 | [0036-valid-sudoku](https://github.com/sourav-357/leetcode/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/sourav-357/leetcode/tree/master/0037-sudoku-solver) |
+| [0063-unique-paths-ii](https://github.com/sourav-357/leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/sourav-357/leetcode/tree/master/0064-minimum-path-sum) |
 | [0079-word-search](https://github.com/sourav-357/leetcode/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/sourav-357/leetcode/tree/master/0130-surrounded-regions) |
